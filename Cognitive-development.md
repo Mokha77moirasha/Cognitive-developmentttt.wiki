@@ -1,0 +1,5 @@
+Cognitive development involves changes in cognitive process and abilities; [cognitive development](https://www.ecdhub.com/) refers to how a person perceives, thinks, and gains understanding of his or her world through the interaction of genetic and learned factors. 
+
+Over 100+ best handpicked teachers along with 70+ cartoon animation artist making everyday innovative early childhood content week-wise, age wise and 20+ subject wise. Yes, we are not limited to STEM but one step ahead with rich content for kids age up to 8 years and now additionally for parents and teachers all inclusive. Platform includes everything from learning videos, counting numbers, lessons, quizzes, mini games along with certification and badges. 
+
+Contact us today! For More Information Visit Our Website: https://www.ecdhub.com/ 
